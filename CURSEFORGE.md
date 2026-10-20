@@ -86,6 +86,10 @@ Made by **Pocky** · [source code](https://github.com/Pocky-l/Mekanism-MoreSolar
 
 [![Rancher's Vacpack](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/vacpack.png)](https://www.curseforge.com/minecraft/mc-mods/ranchers-vacpack) **[Rancher's Vacpack](https://www.curseforge.com/minecraft/mc-mods/ranchers-vacpack)** - a Slime Rancher vacuum gun for items and small mobs
 
+**🔮 Magic**
+
+[![HexTale](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/hextale.png)](https://www.curseforge.com/minecraft/mc-mods/hextale) **[HexTale](https://www.curseforge.com/minecraft/mc-mods/hextale)** - hextech magic to research, distil and bind with runes, inspired by Arcane and Thaumcraft
+
 **🛠️ Server tools**
 
 [![Inventory Backups](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/inventorybackups.png)](https://www.curseforge.com/minecraft/mc-mods/inventory-backups) **[Inventory Backups](https://www.curseforge.com/minecraft/mc-mods/inventory-backups)** - inventory and ender chest backups with one-click restore for admins
