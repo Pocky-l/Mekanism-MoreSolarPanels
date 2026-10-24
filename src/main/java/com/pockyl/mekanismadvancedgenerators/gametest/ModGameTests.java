@@ -1,6 +1,9 @@
 package com.pockyl.mekanismadvancedgenerators.gametest;
 
+import mekanism.api.energy.IEnergyContainer;
 import mekanism.common.config.IConfigTranslation;
+import mekanism.common.resource.PrimaryResource;
+import mekanism.common.resource.ResourceType;
 import mekanism.common.registries.MekanismBlocks;
 import mekanism.common.registries.MekanismItems;
 import mekanism.common.tile.TileEntityEnergyCube;
@@ -232,6 +235,29 @@ public final class ModGameTests {
         ItemStack cosmic = recipe.get().value().assemble(input, level.registryAccess());
         helper.assertTrue(cosmic.is(ModBlocks.ENERGY_CUBES.get(AdvancedEnergyCubeTier.COSMIC).asItem()), "Crafted " + cosmic);
         assertValue(helper, "energy after the upgrade", StorageUtils.getEnergyContainer(cosmic, 0).getEnergy(), 100_000_000L);
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void panelUpgradeKeepsEnergy(GameTestHelper helper) {
+        // A full Advanced panel and a full energy tablet hold more than a Hybrid panel: the rest is dropped, the
+        // craft still works.
+        ItemStack advanced = new ItemStack(ModBlocks.SOLAR_PANELS.get(SolarTier.ADVANCED));
+        StorageUtils.getEnergyContainer(advanced, 0).setEnergy(SolarTier.ADVANCED.defaultStorage(SolarSize.PANEL));
+        ItemStack tablet = new ItemStack(MekanismItems.ENERGY_TABLET.get());
+        IEnergyContainer tabletEnergy = StorageUtils.getEnergyContainer(tablet, 0);
+        tabletEnergy.setEnergy(tabletEnergy.getMaxEnergy());
+        ItemStack element = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(MekanismAdvancedGenerators.MOD_ID, "hybrid_solar_element")));
+        ItemStack osmium = new ItemStack(MekanismItems.PROCESSED_RESOURCES.get(ResourceType.INGOT, PrimaryResource.OSMIUM).get());
+        ItemStack circuit = new ItemStack(MekanismItems.ADVANCED_CONTROL_CIRCUIT.get());
+        CraftingInput input = CraftingInput.of(3, 3, List.of(element, element, element, osmium, advanced, osmium, circuit, tablet, circuit));
+        ServerLevel level = helper.getLevel();
+        var recipe = level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, input, level);
+        helper.assertTrue(recipe.isPresent(), "No recipe for the Hybrid panel");
+        ItemStack hybrid = recipe.get().value().assemble(input, level.registryAccess());
+        helper.assertTrue(hybrid.is(ModBlocks.SOLAR_PANELS.get(SolarTier.HYBRID).asItem()), "Crafted " + hybrid);
+        IEnergyContainer energy = StorageUtils.getEnergyContainer(hybrid, 0);
+        assertValue(helper, "energy after the upgrade", energy.getEnergy(), energy.getMaxEnergy());
         helper.succeed();
     }
 

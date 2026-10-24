@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "mekanism:mek_data",
   "result": { "id": "mekanismadvancedgenerators:big_hybrid_solar_generator" },
   "pattern": [ "AOA", "AOA", "RRR" ],
   "key": {

@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "mekanism:mek_data",
   "result": { "id": "mekanismadvancedgenerators:photonic_energy_tablet" },
   "pattern": [ "ABA", "DCD", "ABA" ],
   "key": {

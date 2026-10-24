@@ -28,7 +28,7 @@ the client and the server
 
 Solar elements (black glass, lapis dust and enriched materials) and control circuits turn Mekanism's Solar Generator
 into the Advanced Solar Panel, each panel into the next tier, and four panels into a big generator (shapeless crafting
-gives them back). Cubes and cables start from Mekanism's Ultimate ones. All recipes are in
+gives them back); the stored energy goes along with every upgrade. Cubes and cables start from Mekanism's Ultimate ones. All recipes are in
 [JEI](https://www.curseforge.com/minecraft/mc-mods/jei).
 
 ## ⚙️ Configuration

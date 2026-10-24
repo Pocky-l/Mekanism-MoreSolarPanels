@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Versions before 2.3.0 are listed on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mekanism-advancedgenerators/files).
 
+## [2.3.2] - 2026-10-25
+### Changed
+- Upgrading a solar panel to the next tier, building a big solar generator from four panels and upgrading an energy
+  tablet keep the stored energy (Energy Tablets used in the recipe add theirs). Energy beyond what the new block holds
+  is lost, the craft always works.
+- Ukrainian and Chinese translations cover the big solar generators and all descriptions.
+
 ## [2.3.1] - 2026-10-13
 ### Added
 - Solar panels and big solar generators show their peak generation and energy buffer in the tooltip, right under the

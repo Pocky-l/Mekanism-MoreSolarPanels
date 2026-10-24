@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "mekanism:mek_data",
   "result": { "id": "mekanismadvancedgenerators:light_absorbing_solar_panel" },
   "pattern": [ "GGG", "RAR", "OCO" ],
   "key": {
