@@ -68,23 +68,11 @@ Made by **Pocky** · [source code](https://github.com/Pocky-l/Mekanism-MoreSolar
 
 [![Rustling Leaves](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/rustling_leaves.png)](https://www.curseforge.com/minecraft/mc-mods/rustling-leaves) **[Rustling Leaves](https://www.curseforge.com/minecraft/mc-mods/rustling-leaves)** - falling leaves and leaf piles you can wade through and rake, client-side
 
-**💡 Light**
-
-[![Lumen Rigs](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/lumen_rigs.png)](https://www.curseforge.com/minecraft/mc-mods/lumen-rigs) **[Lumen Rigs](https://www.curseforge.com/minecraft/mc-mods/lumen-rigs)** - aimable spotlights and floodlights with colored light and visible beams
-
-[![Neon Glowsticks](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/neon_glowsticks.png)](https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks) **[Neon Glowsticks](https://www.curseforge.com/minecraft/mc-mods/neon-glowsticks)** - throwable glowsticks that bounce, roll and light up the dark
-
 **🎨 Graphics & performance**
 
 [![Turbo for Distant Horizons](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/dhturbo.png)](https://www.curseforge.com/minecraft/mc-mods/turbo-for-distant-horizons) **[Turbo for Distant Horizons](https://www.curseforge.com/minecraft/mc-mods/turbo-for-distant-horizons)** - Distant Horizons terrain generated several times faster
 
 [![Pocky Shaders](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/pocky_shaders.png)](https://www.curseforge.com/minecraft/shaders/pocky-shaders) **[Pocky Shaders](https://www.curseforge.com/minecraft/shaders/pocky-shaders)** - a cosy, natural shader pack that shows the weather of these mods
-
-**⚔️ Gear & gameplay**
-
-[![Holy Staff](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/holy_staff.png)](https://www.curseforge.com/minecraft/mc-mods/holy-staff) **[Holy Staff](https://www.curseforge.com/minecraft/mc-mods/holy-staff)** - a healing staff with three skills and flying heal numbers
-
-[![Rancher's Vacpack](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/vacpack.png)](https://www.curseforge.com/minecraft/mc-mods/ranchers-vacpack) **[Rancher's Vacpack](https://www.curseforge.com/minecraft/mc-mods/ranchers-vacpack)** - a Slime Rancher vacuum gun for items and small mobs
 
 **🔮 Magic**
 
@@ -93,5 +81,15 @@ Made by **Pocky** · [source code](https://github.com/Pocky-l/Mekanism-MoreSolar
 **🛠️ Server tools**
 
 [![Inventory Backups](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/inventorybackups.png)](https://www.curseforge.com/minecraft/mc-mods/inventory-backups) **[Inventory Backups](https://www.curseforge.com/minecraft/mc-mods/inventory-backups)** - inventory and ender chest backups with one-click restore for admins
+
+**🧩 Libraries & addons**
+
+[![Diegesis](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/diegesis.png)](https://www.curseforge.com/minecraft/mc-mods/diegesis) **[Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)** - a library for interfaces you work with right on the block, with no menu screen
+
+[![Hands-On Delight](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_delight.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight) **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - cook in Farmer's Delight with your own hands, right on its blocks
+
+[![Hands-On Furniture](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_furniture.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture) **[Hands-On Furniture](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture)** - open MrCrayfish's fridges, cabinets and drawers by hand and put food anywhere on their shelves
+
+[![Hands-On Vanilla](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_vanilla.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla) **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - craft and smelt with your own hands, right on the crafting table and the furnace, client-side
 
 <!-- more-mods:end -->
