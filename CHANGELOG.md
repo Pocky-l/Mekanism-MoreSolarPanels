@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Versions before 2.3.0 are listed on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mekanism-advancedgenerators/files).
 
-## [2.3.3] - Unreleased
+## [2.3.3] - 2026-12-12
 ### Fixed
 - The hum of solar generators stops when machine sounds are turned off and follows the sound volume and muffling upgrades
   right away (thanks to rianfalltwilight-lab, [#15](https://github.com/Pocky-l/Mekanism-MoreSolarPanels/pull/15)).
