@@ -5,6 +5,9 @@ plugins {
     id 'me.modmuss50.mod-publish-plugin' version '2.2.1'
 }
 
+// Patrons in the in-game description.
+apply from: rootProject.file('gradle/supporters.gradle')
+
 version = mod_version
 group = mod_group_id
 
@@ -117,7 +120,7 @@ var generateModMetadata = tasks.register('generateModMetadata', ProcessResources
             mod_license            : mod_license,
             mod_version            : mod_version,
             mod_authors            : mod_authors,
-            mod_description        : mod_description,
+            mod_description        : describeMod('toml'),
             mod_url                : mod_url,
             mekanism_version_range : mekanism_version_range,
     ]

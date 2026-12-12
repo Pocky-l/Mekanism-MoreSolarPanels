@@ -1,0 +1,50 @@
+// Patrons shown in the mod's description on the in-game Mods screen (Mod Menu on Fabric), in a paragraph of their own.
+// The names come from tools/supporters/supporters.txt of the author's workspace (filled from Patreon by
+// tools/supporters/fetch.py), one per line; a build outside that workspace shows the description as it is.
+// Usage in a build that expands mod metadata: apply from: rootProject.file('gradle/supporters.gradle'), then
+// mod_description: describeMod('toml') for a mods.toml, describeMod('json') for a fabric.mod.json.
+
+def supporterNames = {
+    File dir = rootProject.projectDir
+    while (dir != null) {
+        if (new File(dir, 'workspace.properties').isFile()) {
+            File list = new File(dir, 'tools/supporters/supporters.txt')
+            return list.isFile() ? list.readLines('UTF-8').collect { it.trim() }.findAll { it } : []
+        }
+        dir = dir.parentFile
+    }
+    return []
+}
+
+def jsonText = { String text ->
+    StringBuilder out = new StringBuilder()
+    text.each { String c ->
+        switch (c) {
+            case '"': out.append('\\"'); break
+            case '\\': out.append('\\\\'); break
+            case '\n': out.append('\\n'); break
+            default: out.append((c as char) < (' ' as char) ? '' : c)
+        }
+    }
+    return out.toString()
+}
+
+// Names in any script: expanded files are read and written as UTF-8, not in the JVM's charset (windows-1251 here).
+tasks.withType(ProcessResources).configureEach {
+    filteringCharset = 'UTF-8'
+}
+
+ext.describeMod = { String format ->
+    String description = project.findProperty('mod_description')
+    List<String> names = supporterNames()
+    if (names.isEmpty()) {
+        return description
+    }
+    // A name never closes the toml string or brings its own lines.
+    String paragraph = 'Thank you to my supporters on Patreon:\n' +
+            names.collect { it.replace("'''", "''").replaceAll('[\\p{Cntrl}]', '') }.join(', ')
+    if (format == 'json') {
+        return description + '\\n\\n' + jsonText(paragraph)
+    }
+    return description + '\n\n' + paragraph
+}
