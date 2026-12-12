@@ -88,7 +88,11 @@ Made by **Pocky** · [source code](https://github.com/Pocky-l/Mekanism-MoreSolar
 
 [![Hands-On Delight](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_delight.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight) **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - cook in Farmer's Delight with your own hands, right on its blocks
 
+[![Hands-On Fishing](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_fishing.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing) **[Hands-On Fishing](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing)** - build your fishing rod by hand and reel in live fish, alone or with other fishing mods
+
 [![Hands-On Furniture](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_furniture.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture) **[Hands-On Furniture](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture)** - open MrCrayfish's fridges, cabinets and drawers by hand and put food anywhere on their shelves
+
+[![Hands-On Let's Do](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_letsdo.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do) **[Hands-On Let's Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - work at the Let's Do stations with your own hands, right where they stand
 
 [![Hands-On Vanilla](https://raw.githubusercontent.com/Pocky-l/Mekanism-MoreSolarPanels/main/docs/more-mods/handson_vanilla.png)](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla) **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - craft and smelt with your own hands, right on the crafting table and the furnace, client-side
 
